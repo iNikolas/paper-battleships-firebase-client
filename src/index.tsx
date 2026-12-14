@@ -3,25 +3,23 @@ import { createRoot } from "react-dom/client";
 import { CssBaseline } from "@mui/material";
 import {
   FirebaseAppProvider,
-  useFirebaseApp,
   AuthProvider,
   FirestoreProvider,
   StorageProvider,
 } from "reactfire";
-import firebaseConfig from "./app/firebaseConfig";
 import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 import { getStorage } from "firebase/storage";
 import { AppProvider, ColorModeProvider, UIContextProvider } from "./context";
 import { AppRouter } from "./app/router";
+import { app } from "./app/firebaseConfig";
 
 const root = createRoot(document.getElementById("root")!);
 
 const Root: React.FC = ({ children }) => {
-  const app = useFirebaseApp();
-  const auth = getAuth(app);
-  const firestore = getFirestore(app);
-  const storage = getStorage(app);
+  const auth = getAuth();
+  const firestore = getFirestore();
+  const storage = getStorage();
 
   return (
     <AuthProvider sdk={auth}>
@@ -41,7 +39,7 @@ root.render(
   <React.StrictMode>
     <UIContextProvider>
       <AppProvider>
-        <FirebaseAppProvider firebaseConfig={firebaseConfig}>
+        <FirebaseAppProvider firebaseApp={app}>
           <Root>
             <AppRouter />
           </Root>

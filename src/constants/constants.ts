@@ -9,7 +9,7 @@ import pirate2Img from "../images/pirate 2.png";
 const isDevelopment = process.env.NODE_ENV === "development";
 
 export const HOST = isDevelopment
-  ? "localhost:4000"
+  ? "192.168.50.83:4000"
   : "paper-battleships-game-server.herokuapp.com";
 
 export const MONTHS = [
