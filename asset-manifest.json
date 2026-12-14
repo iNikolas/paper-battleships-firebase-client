@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.js": "/paper-battleships-firebase-client/static/js/main.aa9e4fcc.js",
+    "main.js": "/paper-battleships-firebase-client/static/js/main.0f55bf92.js",
     "static/media/uk_post-1.webp": "/paper-battleships-firebase-client/static/media/uk_post-1.af6da8f6b8e06ae96d85.webp",
     "static/media/mark.png": "/paper-battleships-firebase-client/static/media/mark.89cc57e9cbe019ab29a1.png",
     "static/media/pirate 2.png": "/paper-battleships-firebase-client/static/media/pirate 2.5df2f5448c0fe8017fb7.png",
@@ -10,12 +10,12 @@
     "static/media/sailor-man-mascot-design_26838-130.webp": "/paper-battleships-firebase-client/static/media/sailor-man-mascot-design_26838-130.03d9367acecbbcc156d6.webp",
     "static/media/explosion.wav": "/paper-battleships-firebase-client/static/media/explosion.a7ceaa34b0729124232e.wav",
     "static/media/notification.mp3": "/paper-battleships-firebase-client/static/media/notification.d92af157100c199964ff.mp3",
-    "static/media/explosion_icon.svg": "/paper-battleships-firebase-client/static/media/explosion_icon.f8367693c88a7d2df40d5a41cf8c3ead.svg",
+    "static/media/explosion_icon.svg": "/paper-battleships-firebase-client/static/media/explosion_icon.4e5ee3b4e4239797397cd46ee983067e.svg",
     "static/media/logo.svg": "/paper-battleships-firebase-client/static/media/logo.b2f43d19a38a91756d4072284be7ef76.svg",
     "index.html": "/paper-battleships-firebase-client/index.html",
-    "main.aa9e4fcc.js.map": "/paper-battleships-firebase-client/static/js/main.aa9e4fcc.js.map"
+    "main.0f55bf92.js.map": "/paper-battleships-firebase-client/static/js/main.0f55bf92.js.map"
   },
   "entrypoints": [
-    "static/js/main.aa9e4fcc.js"
+    "static/js/main.0f55bf92.js"
   ]
 }
