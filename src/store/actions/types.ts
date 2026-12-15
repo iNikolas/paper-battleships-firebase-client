@@ -6,7 +6,7 @@ export const Actions = { ...LobbyActions, ...GameActions };
 
 export interface UpdateLobbyStateAction {
   type: LobbyActions.UPDATE_LOBBY_STATE;
-  payload: { [index: string]: any };
+  payload: { [index: string]: unknown };
 }
 
 export interface RefuseDitchGameRequestAction {
